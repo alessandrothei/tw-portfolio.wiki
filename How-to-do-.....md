@@ -3,9 +3,11 @@ Learn to add numbers using Calc APP
 ### Prerequisites
 You must have basic math knowledge
 ### Steps
-_In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
+1. Start the app
+2. type the number
+3. Choose the button
 ### Result
-_In this section provide information on the expected result, once the user performs the steps of the task._
+the result appears on the screen
 ### Example
 _In this section example on performing the steps to achieve the expected result._
 
