@@ -9,4 +9,4 @@ You must have basic math knowledge
 ### Result
 the result appears on the screen
 
-[image](https://www.canva.com/design/DAFAgKzvyWA/HnCv9_sSc76jAkJ4pIpBIA/edit?utm_content=DAFAgKzvyWA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+[image](https://www.canva.com/design/DAFAgKzvyWA/ErBpabiSsB2i8PD-oa4o1Q/view?utm_content=DAFAgKzvyWA&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
